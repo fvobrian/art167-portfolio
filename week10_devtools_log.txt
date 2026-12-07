@@ -1,0 +1,37 @@
+ART 167 — Week 10 DevTools Log
+Name: Brian Santacruz
+
+A) Elements panel checks
+1) Selected element:
+  - What I clicked on: <a href="index.html">Home</a>
+  - One CSS rule applied (selector + property): header nav a { font-weight: 600;
+  - Where it comes from (styles.css line/section if you can tell): styles.css:40
+
+2) Box model check (Computed tab)
+  - Element checked: <main> container
+  - Margin/Padding/Border observation: margin is 0 on top and bottom, but changed on left and right side depending on screen size. Border is 0 all around. Padding is 20 all around.
+
+B) Console panel checks
+3) Any errors? (YES/NO):NO
+  - If YES, copy one error line here: N/A
+  - What it means in plain English: N/A
+
+C) Network panel checks
+4) Confirm styles.css loaded (YES/NO): YES
+5) Confirm Google Fonts loaded (YES/NO): YES
+  - If NO, what did you see (404, blocked, wrong link)?
+
+D) Two fixes I made (required)
+Fix 1:
+ - Problem: Original fonts and weights (258 and 680) were replaced with 400/600 on DM Sans, and 600/700 on Merriweather.
+ - Found using (Elements/Console/Network): Elements
+ - File changed: index.html, about.html, work.html, contact.html, and styles.css
+ - What I changed: added the updated google fonts link in the head section, removed the conflicting css rules from week 7.
+ - Verified fix in DevTools (how?): Elements tab, font is now reflecting.
+
+Fix 2:
+ - Problem: Navigation tabs did not highlight or indicate selection.
+ - Found using (Elements/Console/Network): Elements
+ - File changed: styles.css
+ - What I changed: Added the header nav a:focus provided in the weekly assignment.
+ - Verified fix in DevTools (how?): Elements tab, <a href="index.html">Home</a>, Styles tab, clicked on :hov, and clicked/unclicked :hover box.

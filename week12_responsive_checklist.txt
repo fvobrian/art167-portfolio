@@ -1,0 +1,21 @@
+ART 167 — Week 12 Responsive Checklist
+Name: Brian Santacruz
+
+Test widths (PASS/FAIL)
+A) 375px wide (phone)
+  - Nav is easy to tap and not cramped: PASS
+  - Work projects stack or wrap cleanly: PASS
+  - No horizontal scrolling: PASS
+
+B) 768px wide (tablet)
+  - Nav still works and looks clean: PASS
+  - Work projects show 2 columns (if space allows): PASS
+
+C) 1200px wide (desktop)
+  - Text line length stays readable (max-width): PASS
+  - Work projects show 3 columns (if space allows): PASS
+
+Fix log (list at least 2 fixes you made):
+- Fix 1: I added the following code to my styles.css: img { max-width: 100%; height: auto;} Doing so allowed my self-portrait and svg camcorder file to also change with the different widths.
+
+- Fix 2: Adjusted the padding in the nav links as the professor instructed in the review notes. This allowed the nav to work in the different screen sizes. I did fix this issue with the padding, but it messed with my sprite image. My icons are not overlapping, when it worked previously. (NOTE TO PROFESSOR): Could you please assist me with the sprite image? I followed your instructions by using the sprite image website generator and created my own framing in Canva, but I was unable to achieve the desired result. The original padding I used previously worked, but after applying your instructions, it is no longer correct. I would appreciate your help!

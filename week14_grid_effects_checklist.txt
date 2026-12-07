@@ -1,0 +1,22 @@
+ART 167 — Week 14 Grid + Effects Checklist
+Name: Brian Santacruz
+
+GRID TESTS (PASS/FAIL)
+A) Desktop (~1200px): projects form multiple columns: PASS
+B) Medium (~800px): grid still looks clean (no overflow): PASS
+C) Phone (~375px): projects become 1 column: PASS
+D) Featured project spans taller on desktop (>=850px): PASS
+E) No horizontal scrolling: PASS
+
+EFFECTS + ACCESSIBILITY (PASS/FAIL)
+F) Project cards have border-radius + box-shadow: PASS
+G) Project cards lift slightly on hover: PASS
+H) Nav links show hover feedback: PASS
+I) Nav links show focus outline when tabbing: PASS
+J) Submit button shows hover + focus feedback: PASS
+K) One animation exists and is subtle: PASS
+L) prefers-reduced-motion rule exists: PASS
+
+FIX LOG (at least 2 fixes or improvements)
+- Fix 1: Added padding (16px) to project cards and changed the text to .92rem to make the text small enough to fit in the borders comfortably.
+- Fix 2: Changed the featured project card alignment (align-content:) from center to start to remove the wide gap between the top border and the title.
