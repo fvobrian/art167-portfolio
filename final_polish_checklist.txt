@@ -1,0 +1,52 @@
+ART 167 — Final Polish Checklist (Weeks 16–17)
+Name: Brian Santacruz
+
+LIVE LINKS
+- Live site URL: https://fvobrian.github.io/art167-portfolio/
+- Repo URL: https://github.com/fvobrian/art167-portfolio
+
+A) REQUIRED UX/UI IMPROVEMENTS (complete at least 5)
+Mark PASS when finished:
+1) Improve spacing/whitespace in at least TWO areas (sections/cards/nav): PASS
+2) Improve heading clarity/hierarchy (h1/h2/h3 text + spacing): PASS
+3) Improve navigation usability (tap targets + hover/focus clarity): PASS
+4) Improve readability (line-length, line-height, font sizing): PASS
+5) Improve consistency (cards/buttons/links look consistent across pages): PASS
+6) Improve contrast where needed (text on backgrounds): ____
+7) Improve Work page scanability (clear project titles, consistent card layout): ____
+(Choose at least 5 total — you can do more.)
+
+B) REQUIRED CODE / MAINTAINABILITY IMPROVEMENTS (complete at least 3)
+Mark PASS when finished:
+1) Re-organize styles.css with clear section comments (Base, Typography, Nav, Layout/Grid, Components, Effects, Media Queries): ____
+2) Remove or comment out unused CSS rules: PASS
+3) Standardize class names / reduce duplicates: PASS
+4) Make indentation and formatting consistent across HTML + CSS: PASS
+5) Add or improve helpful comments (not excessive): ____
+(Choose at least 3 total — you can do more.)
+
+C) SITE-WIDE FUNCTION CHECKS (PASS/FAIL)
+- Nav links work from every page: PASS
+- Responsive behavior works at ~375px, ~768px, ~1200px: PASS
+- No horizontal scrolling on mobile: PASS
+- Keyboard focus is visible when tabbing (nav + form): PASS
+- Contact form required fields still work: PASS
+- Work page projects grid still works: PASS
+- Table still has caption + headers: PASS
+- Images/media load properly: PASS
+
+D) VALIDATION (PASS/FAIL)
+- index.html: 0 errors PASS
+- about.html: 0 errors PASS
+- work.html: 0 errors PASS
+- contact.html: 0 errors PASS
+
+E) CHANGE LOG (at least 8 specific changes)
+1) combined regular header nav a, hover, and focus rules into one block and removed duplicate 2px focus rule
+2) Removed duplicate header nav a font weight: 600; rule from the top of css file
+3) Deleted conflicting .projects grid column override (repeat(2, 1fr) at 900lx and 1 fr at 600px) so auto-fit controls column sizes
+4) Merged duplicate .projects .project rules into one block with min-width: 0, overflow-wrap: anywhere, padding, border-radius, box-shadow, and hover transition
+5) Updated .projects .project p and li to 1rem font-size and 1.6 line-height, and added spacing rules for .projects .project h3, h4, ul/ol, and li
+6) Combined duplicate footer rules and removed unused/commented Week 12 flexbox and Week 13 grid snippets
+7) Added autocomplete="name", autocomplete="email", and autocomplete="tel" to fullname, email, and phone in contact.html
+8) Added a note on contact.html explaining that the form is not connected to a message delivery service.
