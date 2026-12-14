@@ -39,20 +39,20 @@
     <!-- Name -->
     <p>
       <label for="fullname">Full Name (required)</label><br>
-      <input type="text" id="fullname" name="fullname" required>
+      <input type="text" id="fullname" name="fullname" autocomplete="name" required>
     </p>
 
     <!-- Email -->
     <p>
       <label for="email">Email (required)</label><br>
-      <input type="email" id="email" name="email" required>
+      <input type="email" id="email" name="email" autocomplete="email" required>
       <br><small>Example: name@example.com</small>
     </p>
 
     <!-- Phone -->
     <p>
       <label for="phone">Phone (optional)</label><br>
-      <input type="tel" id="phone" name="phone">
+      <input type="tel" id="phone" name="phone" autocomplete="tel">
       <br><small>If you include a phone number, use digits only (No -,+, or ()).</small>
     </p>
 
@@ -92,7 +92,9 @@
     <p>
       <label for="message">Message (required)</label><br>
       <textarea id="message" name="message" rows="6" cols="40" required></textarea>
-      <br><small>Please provide as much information as possible for me to better meet your needs.</small>
+      <br><small>Please provide as much information as possible for me to better meet your needs.
+        NOTE: This form demonstrates HTML form functionality as part of my web design coursework. It is not currently connected to a message delivery service.
+      </small>
     </p>
 
     <!-- Buttons -->

@@ -62,22 +62,6 @@ header nav li {
   float: left;
 }
 
-header nav a {
-  display: block;
-  padding: 30px 16px;
-  text-decoration: none;
-  border-right: 1px solid #ccc;
-}
-
-header nav a:focus {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-
-header nav a:hover {
-  text-decoration: underline;
-}
-
 /* ===== Week 7: Cascade demonstration ===== */
 .project p { line-height: 1.8; } /* override p for project paragraphs */
 
@@ -137,19 +121,34 @@ footer {
 
 .hero h2 { margin-top: 0; }
 
-/* ===== Week 11: Subtle footer gradient ===== */
-footer {
-  background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.08));
-}
-
-/* ===== Week 11: Navigation Sprites ===== */
 header nav a {
   display: flex;
   align-items: center;
   gap: 8px;
   min-height: 88px;
   padding: 12px 16px;
+  text-decoration: none;
+  border-right: 1px solid #ccc;
+  font-weight: 600;
+  transition: background-color 160ms ease;
 }
+
+header nav a:hover {
+  text-decoration: underline;
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+header nav a:focus {
+  outline: 3px solid currentColor;
+  outline-offset: -3px;
+}
+
+
+/* ===== Week 11: Subtle footer gradient ===== */
+footer {
+  background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,0.08));
+}
+
 
 /* Create an individual box for each icon */
 header nav a.nav-home::before,
@@ -219,13 +218,6 @@ audio {
   max-width: 100%;
 }
 
-
-
-.projects .project {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
 /* Form responsive sizing (prevents 375px overflow) */
 input, select, textarea {
   max-width: 100%;
@@ -251,6 +243,8 @@ fieldset {
 
 /* ===== Week 14: Project card polish ===== */
 .projects .project {
+  min-width: 0;
+  overflow-wrap: anywhere;
   padding: 16px;
   border-radius: 20px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.10);
@@ -267,19 +261,6 @@ fieldset {
   box-shadow: 0 6px 18px rgba(0,0,0,0.14);
 }
 
-/* ===== Week 14: Nav interaction feedback ===== */
-header nav a {
-  transition: background-color 160ms ease;
-}
-
-header nav a:hover {
-  background-color: rgba(0,0,0,0.06);
-}
-
-header nav a:focus {
-  outline: 3px solid currentColor;
-  outline-offset: -3px;
-}
 
 /* ===== Week 14: Submit button polish ===== */
 button[type="submit"] {
@@ -340,9 +321,6 @@ button[type="submit"]:focus {
   header nav a.nav-home::before {background-position: 0 0;}
   header nav a.nav-work::before {background-position: -32px 0;}
   header nav a.nav-contact::before {background-position: -64px 0;}
-
-  /* Two project columns */
-  .projects {grid-template-columns: repeat(2, 1fr); }
 }
 
 /*Small screens: 600px and below */
@@ -356,9 +334,6 @@ button[type="submit"]:focus {
     border-right: none;
     border-bottom: 1px solid #ccc;
   }
-
-  /*One project column */
-  .projects {grid-template-columns: 1fr; }
 
   /* Feature image fits cleanly on small screens */
   .feature {
